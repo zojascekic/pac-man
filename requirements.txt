@@ -1,2 +1,2 @@
 # Provided maze generator (assigned A-Maze-ing package, used as-is)
-vendor/mazegenerator-2.1.0-py3-none-any.whl
+libs/mazegenerator-2.1.0-py3-none-any.whl
