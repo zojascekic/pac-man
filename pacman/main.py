@@ -1,6 +1,7 @@
 """Command-line handling and top-level error guard for the game."""
 
 from pathlib import Path
+from pacman.logic.config import load_config
 
 USAGE = "Usage: python3 pac-man.py <config.json>"
 
@@ -38,7 +39,10 @@ def main(args: list[str]) -> int:
     """
     try:
         config_path = check_arguments(args)
-        # TODO(#3): load the config; TODO(#5): open the window, run the loop.
+        config = load_config(config_path)
+        print(f"Config loaded: {len(config.levels)} "
+              f"levels, {config.lives} lives")
+        # TODO(#5): open the window, run the loop.
         print(f"Config file: {config_path} (game not implemented yet)")
     except ValueError as error:
         print(f"Error: {error}")
